@@ -3,5 +3,7 @@
 .kiro/
 .pytest_cache/
 /**/__pycache__/
+.env
 
-lab-professor/
+credentials.json
+token.json
