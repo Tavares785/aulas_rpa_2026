@@ -1,0 +1,58 @@
+2026-11-30 18:39:13,471 - INFO - Aluno adicionado à fila: LUCAS  RODRIGUES
+2026-11-30 18:39:13,471 - INFO - Aluno adicionado à fila: JULIA FERREIRA ALMEIDA
+2026-11-30 18:39:13,471 - INFO - Aluno adicionado à fila: Thiago Araujo
+2026-11-30 18:39:13,471 - INFO - Aluno adicionado à fila:   Igor RODRIGUES 
+2026-11-30 18:39:13,471 - INFO - Aluno adicionado à fila: sabrina carvalho
+2026-11-30 18:39:13,472 - INFO - Aluno adicionado à fila: QUEZIA  Ferreira
+2026-11-30 18:39:13,472 - INFO - Aluno adicionado à fila: Igor pereira Ribeiro
+2026-11-30 18:39:13,472 - INFO - Aluno adicionado à fila: CARLOS  Ferreira RODRIGUES
+2026-11-30 18:39:13,472 - INFO - Aluno adicionado à fila: Olivia RODRIGUES Ribeiro
+2026-11-30 18:39:13,472 - INFO - Aluno adicionado à fila: ana Oliveira
+2026-11-30 18:39:17,473 - ERROR - Erro ao processar LUCAS  RODRIGUES: RetryError[<Future at 0x214f86e3b10 state=finished raised Exception>]
+2026-11-30 18:39:17,474 - INFO - Lançamento realizado para JULIA FERREIRA ALMEIDA
+2026-11-30 18:39:17,474 - INFO - JULIA FERREIRA ALMEIDA processado com sucesso
+2026-11-30 18:39:17,474 - INFO - Lançamento realizado para Thiago Araujo
+2026-11-30 18:39:17,474 - INFO - Thiago Araujo processado com sucesso
+2026-11-30 18:39:19,475 - INFO - Lançamento realizado para   Igor RODRIGUES 
+2026-11-30 18:39:19,475 - INFO -   Igor RODRIGUES  processado com sucesso
+2026-11-30 18:39:21,476 - INFO - Lançamento realizado para sabrina carvalho
+2026-11-30 18:39:21,476 - INFO - sabrina carvalho processado com sucesso
+2026-11-30 18:39:21,476 - INFO - Lançamento realizado para QUEZIA  Ferreira
+2026-11-30 18:39:21,476 - INFO - QUEZIA  Ferreira processado com sucesso
+2026-11-30 18:39:21,476 - INFO - Lançamento realizado para Igor pereira Ribeiro
+2026-11-30 18:39:21,476 - INFO - Igor pereira Ribeiro processado com sucesso
+2026-11-30 18:39:21,476 - INFO - Lançamento realizado para CARLOS  Ferreira RODRIGUES
+2026-11-30 18:39:21,476 - INFO - CARLOS  Ferreira RODRIGUES processado com sucesso
+2026-11-30 18:39:23,477 - INFO - Lançamento realizado para Olivia RODRIGUES Ribeiro
+2026-11-30 18:39:23,477 - INFO - Olivia RODRIGUES Ribeiro processado com sucesso
+2026-11-30 18:39:23,477 - INFO - Lançamento realizado para ana Oliveira
+2026-11-30 18:39:23,477 - INFO - ana Oliveira processado com sucesso
+2026-11-30 18:44:56,853 - INFO - Aluno adicionado Ã  fila: LUCAS  RODRIGUES
+2026-11-30 18:44:56,853 - INFO - Aluno adicionado Ã  fila: JULIA FERREIRA ALMEIDA
+2026-11-30 18:44:56,853 - INFO - Aluno adicionado Ã  fila: Thiago Araujo
+2026-11-30 18:44:56,853 - INFO - Aluno adicionado Ã  fila:   Igor RODRIGUES 
+2026-11-30 18:44:56,854 - INFO - Aluno adicionado Ã  fila: sabrina carvalho
+2026-11-30 18:44:56,854 - INFO - Aluno adicionado Ã  fila: QUEZIA  Ferreira
+2026-11-30 18:44:56,854 - INFO - Aluno adicionado Ã  fila: Igor pereira Ribeiro
+2026-11-30 18:44:56,854 - INFO - Aluno adicionado Ã  fila: CARLOS  Ferreira RODRIGUES
+2026-11-30 18:44:56,854 - INFO - Aluno adicionado Ã  fila: Olivia RODRIGUES Ribeiro
+2026-11-30 18:44:56,854 - INFO - Aluno adicionado Ã  fila: ana Oliveira
+2026-11-30 18:44:56,854 - INFO - LanÃ§amento realizado para LUCAS  RODRIGUES
+2026-11-30 18:44:56,855 - INFO - LUCAS  RODRIGUES processado com sucesso
+2026-11-30 18:44:56,855 - INFO - LanÃ§amento realizado para JULIA FERREIRA ALMEIDA
+2026-11-30 18:44:56,855 - INFO - JULIA FERREIRA ALMEIDA processado com sucesso
+2026-11-30 18:44:56,855 - INFO - LanÃ§amento realizado para Thiago Araujo
+2026-11-30 18:44:56,855 - INFO - Thiago Araujo processado com sucesso
+2026-11-30 18:44:56,855 - INFO - LanÃ§amento realizado para   Igor RODRIGUES 
+2026-11-30 18:44:56,855 - INFO -   Igor RODRIGUES  processado com sucesso
+2026-11-30 18:44:58,856 - INFO - LanÃ§amento realizado para sabrina carvalho
+2026-11-30 18:44:58,856 - INFO - sabrina carvalho processado com sucesso
+2026-11-30 18:45:00,857 - INFO - LanÃ§amento realizado para QUEZIA  Ferreira
+2026-11-30 18:45:00,857 - INFO - QUEZIA  Ferreira processado com sucesso
+2026-11-30 18:45:04,859 - ERROR - Erro ao processar Igor pereira Ribeiro: RetryError[<Future at 0x216dd4232f0 state=finished raised Exception>]
+2026-11-30 18:45:04,859 - INFO - LanÃ§amento realizado para CARLOS  Ferreira RODRIGUES
+2026-11-30 18:45:04,859 - INFO - CARLOS  Ferreira RODRIGUES processado com sucesso
+2026-11-30 18:45:04,859 - INFO - LanÃ§amento realizado para Olivia RODRIGUES Ribeiro
+2026-11-30 18:45:04,859 - INFO - Olivia RODRIGUES Ribeiro processado com sucesso
+2026-11-30 18:45:04,860 - INFO - LanÃ§amento realizado para ana Oliveira
+2026-11-30 18:45:04,860 - INFO - ana Oliveira processado com sucesso
