@@ -1,0 +1,58 @@
+2026-12-01 13:52:52,093 - INFO - Iniciando robô de faturamento avançado.
+2026-12-01 13:52:52,095 - INFO - Produtor iniciado.
+2026-12-01 13:52:52,095 - INFO - Consumidor iniciado.
+2026-12-01 13:52:52,096 - INFO - Aluno adicionado à fila: LUCAS RODRIGUES
+2026-12-01 13:52:52,096 - INFO - Aluno adicionado à fila: JULIA FERREIRA ALMEIDA
+2026-12-01 13:52:52,096 - INFO - Aluno adicionado à fila: Thiago Araujo
+2026-12-01 13:52:52,096 - INFO - Aluno adicionado à fila: Igor RODRIGUES
+2026-12-01 13:52:52,096 - INFO - Aluno adicionado à fila: sabrina carvalho
+2026-12-01 13:52:52,096 - INFO - Aluno adicionado à fila: QUEZIA Ferreira
+2026-12-01 13:52:52,097 - INFO - Aluno adicionado à fila: Igor pereira Ribeiro
+2026-12-01 13:52:52,097 - INFO - Aluno adicionado à fila: CARLOS Ferreira RODRIGUES
+2026-12-01 13:52:52,097 - INFO - Aluno adicionado à fila: Olivia RODRIGUES Ribeiro
+2026-12-01 13:52:52,097 - INFO - Aluno adicionado à fila: ana Oliveira
+2026-12-01 13:52:52,096 - INFO - Aluno: LUCAS RODRIGUES | RA: 0100001 | Média 1: 1.68 | Média 2: 1.76 | Média final: 1.72 | Situação: REPROVADO
+2026-12-01 13:52:52,097 - INFO - Tentando lançar nota de LUCAS RODRIGUES...
+2026-12-01 13:52:52,097 - INFO - Nota lançada com sucesso: LUCAS RODRIGUES | Média: 1.72 | REPROVADO
+2026-12-01 13:52:52,097 - WARNING - Aluno JULIA FERREIRA ALMEIDA está sem RA no CSV.
+2026-12-01 13:52:52,097 - INFO - Aluno: JULIA FERREIRA ALMEIDA | RA:  | Média 1: 5.76 | Média 2: 5.90 | Média final: 5.83 | Situação: REPROVADO
+2026-12-01 13:52:52,097 - INFO - Tentando lançar nota de JULIA FERREIRA ALMEIDA...
+2026-12-01 13:52:52,097 - INFO - Nota lançada com sucesso: JULIA FERREIRA ALMEIDA | Média: 5.83 | REPROVADO
+2026-12-01 13:52:52,097 - WARNING - Aluno Thiago Araujo está sem RA no CSV.
+2026-12-01 13:52:52,097 - INFO - Aluno: Thiago Araujo | RA:  | Média 1: 2.44 | Média 2: 3.04 | Média final: 2.74 | Situação: REPROVADO
+2026-12-01 13:52:52,097 - INFO - Tentando lançar nota de Thiago Araujo...
+2026-12-01 13:52:52,097 - INFO - Nota lançada com sucesso: Thiago Araujo | Média: 2.74 | REPROVADO
+2026-12-01 13:52:52,097 - INFO - Aluno: Igor RODRIGUES | RA: RA100004 | Média 1: 7.92 | Média 2: 7.60 | Média final: 7.76 | Situação: APROVADO
+2026-12-01 13:52:52,097 - INFO - Tentando lançar nota de Igor RODRIGUES...
+2026-12-01 13:52:52,098 - INFO - Nota lançada com sucesso: Igor RODRIGUES | Média: 7.76 | APROVADO
+2026-12-01 13:52:52,098 - INFO - Aluno: sabrina carvalho | RA: 100005 | Média 1: 3.90 | Média 2: 7.88 | Média final: 5.89 | Situação: REPROVADO
+2026-12-01 13:52:52,098 - INFO - Tentando lançar nota de sabrina carvalho...
+2026-12-01 13:52:52,098 - INFO - Nota lançada com sucesso: sabrina carvalho | Média: 5.89 | REPROVADO
+2026-12-01 13:52:52,098 - INFO - Aluno: QUEZIA Ferreira | RA: 100006 | Média 1: 6.44 | Média 2: 5.20 | Média final: 5.82 | Situação: REPROVADO
+2026-12-01 13:52:52,098 - INFO - Tentando lançar nota de QUEZIA Ferreira...
+2026-12-01 13:52:52,098 - INFO - Nota lançada com sucesso: QUEZIA Ferreira | Média: 5.82 | REPROVADO
+2026-12-01 13:52:52,097 - INFO - Produtor finalizou a leitura do CSV.
+2026-12-01 13:52:52,098 - INFO - Aluno: Igor pereira Ribeiro | RA: 100007 | Média 1: 1.96 | Média 2: 7.42 | Média final: 4.69 | Situação: REPROVADO
+2026-12-01 13:52:52,098 - INFO - Tentando lançar nota de Igor pereira Ribeiro...
+2026-12-01 13:52:52,098 - WARNING - Retrying __main__.lancar_nota_portal in 1 seconds as it raised ConnectionError: Falha de conexão com o portal..
+2026-12-01 13:52:53,098 - INFO - Tentando lançar nota de Igor pereira Ribeiro...
+2026-12-01 13:52:53,098 - INFO - Nota lançada com sucesso: Igor pereira Ribeiro | Média: 4.69 | REPROVADO
+2026-12-01 13:52:53,099 - INFO - Aluno: CARLOS Ferreira RODRIGUES | RA: 100008 | Média 1: 4.80 | Média 2: 4.34 | Média final: 4.57 | Situação: REPROVADO
+2026-12-01 13:52:53,099 - INFO - Tentando lançar nota de CARLOS Ferreira RODRIGUES...
+2026-12-01 13:52:53,099 - WARNING - Retrying __main__.lancar_nota_portal in 1 seconds as it raised ConnectionError: Falha de conexão com o portal..
+2026-12-01 13:52:54,099 - INFO - Tentando lançar nota de CARLOS Ferreira RODRIGUES...
+2026-12-01 13:52:54,099 - WARNING - Retrying __main__.lancar_nota_portal in 1 seconds as it raised ConnectionError: Falha de conexão com o portal..
+2026-12-01 13:52:55,100 - INFO - Tentando lançar nota de CARLOS Ferreira RODRIGUES...
+2026-12-01 13:52:55,100 - INFO - Nota lançada com sucesso: CARLOS Ferreira RODRIGUES | Média: 4.57 | REPROVADO
+2026-12-01 13:52:55,101 - INFO - Aluno: Olivia RODRIGUES Ribeiro | RA: 0100009 | Média 1: 7.28 | Média 2: 0.50 | Média final: 3.89 | Situação: REPROVADO
+2026-12-01 13:52:55,101 - INFO - Tentando lançar nota de Olivia RODRIGUES Ribeiro...
+2026-12-01 13:52:55,101 - INFO - Nota lançada com sucesso: Olivia RODRIGUES Ribeiro | Média: 3.89 | REPROVADO
+2026-12-01 13:52:55,101 - INFO - Aluno: ana Oliveira | RA: 100010 | Média 1: 4.24 | Média 2: 3.72 | Média final: 3.98 | Situação: REPROVADO
+2026-12-01 13:52:55,101 - INFO - Tentando lançar nota de ana Oliveira...
+2026-12-01 13:52:55,101 - WARNING - Retrying __main__.lancar_nota_portal in 1 seconds as it raised ConnectionError: Falha de conexão com o portal..
+2026-12-01 13:52:56,102 - INFO - Tentando lançar nota de ana Oliveira...
+2026-12-01 13:52:56,102 - WARNING - Retrying __main__.lancar_nota_portal in 1 seconds as it raised ConnectionError: Falha de conexão com o portal..
+2026-12-01 13:52:57,103 - INFO - Tentando lançar nota de ana Oliveira...
+2026-12-01 13:52:57,103 - INFO - Nota lançada com sucesso: ana Oliveira | Média: 3.98 | REPROVADO
+2026-12-01 13:52:57,103 - INFO - Consumidor finalizou o processamento.
+2026-12-01 13:52:57,104 - INFO - Processamento finalizado.
