@@ -1,0 +1,52 @@
+2026-11-30 23:10:44,721 - INFO - Iniciando o pipeline RPA.
+2026-11-30 23:10:46,724 - INFO - Produtor iniciado.
+2026-11-30 23:10:46,727 - INFO - Aluno adicionado na fila: LUCAS  RODRIGUES
+2026-11-30 23:10:46,727 - INFO - Aluno adicionado na fila: JULIA FERREIRA ALMEIDA
+2026-11-30 23:10:46,727 - INFO - Aluno adicionado na fila: THIAGO ARAUJO
+2026-11-30 23:10:46,727 - INFO - Aluno adicionado na fila: IGOR RODRIGUES
+2026-11-30 23:10:46,728 - INFO - Aluno adicionado na fila: SABRINA CARVALHO
+2026-11-30 23:10:46,728 - INFO - Aluno adicionado na fila: QUEZIA  FERREIRA
+2026-11-30 23:10:46,728 - INFO - Aluno adicionado na fila: IGOR PEREIRA RIBEIRO
+2026-11-30 23:10:46,728 - INFO - Aluno adicionado na fila: CARLOS  FERREIRA RODRIGUES
+2026-11-30 23:10:46,728 - INFO - Aluno adicionado na fila: OLIVIA RODRIGUES RIBEIRO
+2026-11-30 23:10:46,728 - INFO - Aluno adicionado na fila: ANA OLIVEIRA
+2026-11-30 23:10:46,729 - INFO - Produtor finalizado.
+2026-11-30 23:10:46,729 - INFO - Consumidor iniciado.
+2026-11-30 23:10:46,730 - INFO - Aluno processado: LUCAS  RODRIGUES | RA: 0100001 | Média final: 2.15 | Status: REPROVADO
+2026-11-30 23:10:46,730 - INFO - Tentando lançar nota para: LUCAS  RODRIGUES
+2026-11-30 23:10:46,731 - INFO - Nota lançada com sucesso para: LUCAS  RODRIGUES
+2026-11-30 23:10:46,733 - INFO - Aluno processado: JULIA FERREIRA ALMEIDA | RA: 0 | Média final: 8.00 | Status: APROVADO
+2026-11-30 23:10:46,733 - INFO - Tentando lançar nota para: JULIA FERREIRA ALMEIDA
+2026-11-30 23:10:47,734 - INFO - Tentando lançar nota para: JULIA FERREIRA ALMEIDA
+2026-11-30 23:10:47,735 - INFO - Nota lançada com sucesso para: JULIA FERREIRA ALMEIDA
+2026-11-30 23:10:47,740 - INFO - Aluno processado: THIAGO ARAUJO | RA: 0 | Média final: 4.25 | Status: REPROVADO
+2026-11-30 23:10:47,741 - INFO - Tentando lançar nota para: THIAGO ARAUJO
+2026-11-30 23:10:47,741 - INFO - Nota lançada com sucesso para: THIAGO ARAUJO
+2026-11-30 23:10:47,747 - INFO - Aluno processado: IGOR RODRIGUES | RA: RA100004 | Média final: 8.60 | Status: APROVADO
+2026-11-30 23:10:47,749 - INFO - Tentando lançar nota para: IGOR RODRIGUES
+2026-11-30 23:10:47,750 - INFO - Nota lançada com sucesso para: IGOR RODRIGUES
+2026-11-30 23:10:47,760 - INFO - Aluno processado: SABRINA CARVALHO | RA: 100005 | Média final: 7.65 | Status: APROVADO
+2026-11-30 23:10:47,761 - INFO - Tentando lançar nota para: SABRINA CARVALHO
+2026-11-30 23:10:47,762 - INFO - Nota lançada com sucesso para: SABRINA CARVALHO
+2026-11-30 23:10:47,768 - INFO - Aluno processado: QUEZIA  FERREIRA | RA: 100006 | Média final: 8.55 | Status: APROVADO
+2026-11-30 23:10:47,769 - INFO - Tentando lançar nota para: QUEZIA  FERREIRA
+2026-11-30 23:10:48,770 - INFO - Tentando lançar nota para: QUEZIA  FERREIRA
+2026-11-30 23:10:48,771 - INFO - Nota lançada com sucesso para: QUEZIA  FERREIRA
+2026-11-30 23:10:48,778 - INFO - Aluno processado: IGOR PEREIRA RIBEIRO | RA: 100007 | Média final: 5.95 | Status: REPROVADO
+2026-11-30 23:10:48,779 - INFO - Tentando lançar nota para: IGOR PEREIRA RIBEIRO
+2026-11-30 23:10:49,781 - INFO - Tentando lançar nota para: IGOR PEREIRA RIBEIRO
+2026-11-30 23:10:49,782 - INFO - Nota lançada com sucesso para: IGOR PEREIRA RIBEIRO
+2026-11-30 23:10:49,787 - INFO - Aluno processado: CARLOS  FERREIRA RODRIGUES | RA: 100008 | Média final: 5.90 | Status: REPROVADO
+2026-11-30 23:10:49,788 - INFO - Tentando lançar nota para: CARLOS  FERREIRA RODRIGUES
+2026-11-30 23:10:50,789 - INFO - Tentando lançar nota para: CARLOS  FERREIRA RODRIGUES
+2026-11-30 23:10:51,790 - INFO - Tentando lançar nota para: CARLOS  FERREIRA RODRIGUES
+2026-11-30 23:10:51,791 - ERROR - Falha após 3 tentativas para CARLOS  FERREIRA RODRIGUES: Falha simulada de conexão.
+2026-11-30 23:10:51,796 - INFO - Aluno processado: OLIVIA RODRIGUES RIBEIRO | RA: 0100009 | Média final: 4.95 | Status: REPROVADO
+2026-11-30 23:10:51,797 - INFO - Tentando lançar nota para: OLIVIA RODRIGUES RIBEIRO
+2026-11-30 23:10:51,797 - INFO - Nota lançada com sucesso para: OLIVIA RODRIGUES RIBEIRO
+2026-11-30 23:10:51,803 - INFO - Aluno processado: ANA OLIVEIRA | RA: 100010 | Média final: 5.35 | Status: REPROVADO
+2026-11-30 23:10:51,805 - INFO - Tentando lançar nota para: ANA OLIVEIRA
+2026-11-30 23:10:52,806 - INFO - Tentando lançar nota para: ANA OLIVEIRA
+2026-11-30 23:10:52,806 - INFO - Nota lançada com sucesso para: ANA OLIVEIRA
+2026-11-30 23:10:52,806 - INFO - Consumidor finalizado.
+2026-11-30 23:10:52,807 - INFO - Pipeline finalizado.
