@@ -34,8 +34,8 @@ SMTP_PORTA = 587
 SCOPES = ["https://www.googleapis.com/auth/gmail.send"]
 
 PASTA = Path(__file__).resolve().parent
-CREDENCIAIS = PASTA / "credentials.json"
-TOKEN = PASTA / "token.json"
+CREDENCIAIS = Path(os.getenv("GOOGLE_CREDENTIALS_FILE", PASTA / "credentials.json"))
+TOKEN = Path(os.getenv("GOOGLE_TOKEN_FILE", PASTA / "token.json"))
 
 
 # ---------------------------------------------------------------------------
